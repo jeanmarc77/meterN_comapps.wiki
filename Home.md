@@ -34,5 +34,5 @@ IN & OUT are reals counters. IN say 1000kWh, OUT say 800kWH so, you can guess th
 And if IN say 500W, OUT 300W, VIRTUAL is at 200W.
 
 ## Pass-over
-The pass-over, is the value up to where your meter can count. Let say you water can count up to 100000l, it will turn to 0 when the 100000 is hit<br>
+The pass-over, is the value up to where your meter can count. Let say you water can count up to 100000l, it will turn to 0 when the 100000 is hit.<br>
 You have to be carefull with pass-over on virtual meter. One real meter can have pass by and may return wrong value for the virtual one.
