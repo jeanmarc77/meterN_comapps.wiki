@@ -17,6 +17,9 @@ Locate it with 'whereis mycomapp' and 'chmod a+x /pathto/mycomapp.py'.
 ## Allow the access the communication ports
 The peripherals are usually owned by the uucp or dialout group, check (e.g. 'ls -al /dev/ttyUSB0'), add your user to the group: (e.g. 'usermod -a -G uucp http')
 
+## Test your app
+From a terminal first. If all work, you can configure mN.
+
 ## For security reason, set mN's allowed com. app.
 Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
 
@@ -26,5 +29,3 @@ IN ---> OUT<br>
 &nbsp;&nbsp; &nbsp;|--> VIRTUAL<br><br>
 IN & OUT are reals counters. IN say 1000kWh, OUT say 800kWH so, you can guess the VIRTUAL value is at 200kWH.<br>
 And if IN say 500W, OUT 300W, VIRTUAL is at 200W.
-
-
