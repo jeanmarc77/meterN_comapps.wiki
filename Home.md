@@ -24,7 +24,8 @@ Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWD
 
 ## Deamon
 You can make a daemon from a app. This way, it query continuously your app. in a loop, it's more efficient to get several data in once.<br>
-The daemon put the data into shared memory and another app. will quickly fetch the value from there.
+The daemon put the data into shared memory and another app. will quickly fetch the value from there.<br>
+You can start and stop the daemon via metern/config/config_daemon.php
 
 ## Virtual meter
 A virtual meter is a counter that dosen't physicaly exist. <br><br>
