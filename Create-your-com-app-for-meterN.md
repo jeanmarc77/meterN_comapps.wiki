@@ -1,5 +1,3 @@
-# Create your com app for meterN
-
 ## Choose your language
 The language should be able to get data, via serial (RS485,RS432, P1, an arduino, ...) or an another way (MQTT, 1-Wire,..) <br>
 You can use PHP, python, C or whatever you prefer and you are more at ease.<br>
