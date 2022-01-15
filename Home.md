@@ -7,7 +7,7 @@ Pyserial (http://pyserial.sourceforge.net/) is a good help for serial communicat
 ## The output format
 The output format of the communication(s) application(s) must respect JSON format or the [IEC 62056 data set structure](http://en.wikipedia.org/wiki/IEC_62056).
 
-## Grant the permission to execute your com. app. 
+## Grant the permission to execute your app. 
 Locate it with 'whereis mycomapp' and 'chmod a+x /pathto/mycomapp.py'.
 
 ## Make a shortcut 
@@ -23,7 +23,7 @@ From a terminal first. If all work, you can configure mN.
 Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
 
 ## Deamon
-You can make a daemon from a com. app. This way, it query continuously your app. in a loop, it's more efficient to get several data in once.<br>
+You can make a daemon from a app. This way, it query continuously your app. in a loop, it's more efficient to get several data in once.<br>
 The daemon put the data into shared memory and another app. will quickly fetch the value from there.
 
 ## Virtual meter
@@ -31,8 +31,8 @@ A virtual meter is a counter that dosen't physicaly exist. <br><br>
 IN ---> OUT<br>
 &nbsp;&nbsp; &nbsp;|--> VIRTUAL<br><br>
 IN & OUT are reals counters. IN say 1000kWh, OUT say 800kWH so, you can guess the VIRTUAL value is at 200kWH.<br>
-And if IN say 500W, OUT 300W, VIRTUAL is at 200W.
+And, if IN say 500W, OUT 300W, VIRTUAL is at 200W.
 
 ## Pass-over
-The pass-over, is the value up to where your meter can count. Let say you water can count up to 100000l, it will turn to 0 when the 100000 is hit.<br>
+The pass-over, is the value up to where your meter can count. Let say you water can count up to 100000l, it will turn to 0 when 100000 is hit.<br>
 You have to be carefull with pass-over on virtual meter. One real meter can have pass by and may return wrong value for the virtual one.
