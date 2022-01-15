@@ -1,9 +1,9 @@
 # Create your com app for meterN
 
 ## Choose your language
-The language should be able to access communication ports (serial RS485,RS432, P1, an arduino, ...)<br>
+The language should be able to get data, via serial (RS485,RS432, P1, an arduino, ...) or an another way (MQTT, 1-Wire,..) <br>
 You can use PHP, python, C or whatever you prefer and you are more at ease.<br>
-Pyserial (http://pyserial.sourceforge.net/) is usually a good help for that.
+Pyserial (http://pyserial.sourceforge.net/) is a good help for serial communication ports .
 
 ## The output format
 The output format of the communication(s) application(s) must respect JSON format or the [IEC 62056 data set structure](http://en.wikipedia.org/wiki/IEC_62056).
