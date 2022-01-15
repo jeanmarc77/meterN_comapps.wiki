@@ -1,0 +1,30 @@
+# Create your com app for meterN
+
+## Choose your language
+The language should be able to access communication ports (serial RS485,RS432, P1, an arduino, ...)<br>
+You can use PHP, python, C or whatever you prefer and you are more at ease.<br>
+Pyserial (http://pyserial.sourceforge.net/) is usually a good help for that.
+
+## The output format
+The output format of the communication(s) application(s) must respect JSON format or the [IEC 62056 data set structure](http://en.wikipedia.org/wiki/IEC_62056).
+
+## Grant the permission to execute your com. app. 
+Locate it with 'whereis mycomapp' and 'chmod a+x /pathto/mycomapp.py'.
+
+## Make a shortcut 
+'ln -s /pathto/mycomapp.py /usr/bin/mycomapp'
+
+## Allow the access the communication ports
+The peripherals are usually owned by the uucp or dialout group, check (e.g. 'ls -al /dev/ttyUSB0'), add your user to the group: (e.g. 'usermod -a -G uucp http')
+
+## For security reason, set mN's allowed com. app.
+Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
+
+## Virtual meter
+A virtual meter is a counter that dosen't physicaly exist. <br><br>
+IN ---> OUT<br>
+&nbsp;&nbsp; &nbsp;|--> VIRTUAL<br><br>
+IN & OUT are reals counters. IN say 1000kWh, OUT say 800kWH so, you can guess the VIRTUAL value is at 200kWH.<br>
+And if IN say 500W, OUT 300W, VIRTUAL is at 200W.
+
+
