@@ -23,7 +23,7 @@ From a terminal first. If all work, you can configure mN.
 Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
 
 ## Deamon
-You can make a daemon from a app. This way, it query continuously your app. in a loop, it's more efficient to get several data in once.<br>
+You can make a daemon from a app. This way, it query continuously your app. in a loop, it's more efficient if you meter can get several data in once.<br>
 The daemon put the data into shared memory and another app. will quickly fetch the value from there.<br>
 You can start and stop the daemon via metern/config/config_daemon.php
 
@@ -37,3 +37,6 @@ And, if IN say 500W, OUT 300W, VIRTUAL is at 200W.
 ## Pass-over
 The pass-over, is the value up to where your meter can count. Let say you water can count up to 100000l, it will turn to 0 when 100000 is hit.<br>
 You have to be carefull with pass-over on virtual meter. One real meter can have pass by and may return wrong value for the virtual one.
+
+## Trigger
+You can request a script each 5min via config/config_trigger.php. It can make some automation, send a warning or whatever you which.
