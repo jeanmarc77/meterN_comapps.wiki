@@ -1,6 +1,6 @@
 # Create your com app for meterN
 ## Choose your language
-The language should be able to get data, via serial (RS485,RS432, P1, an arduino, ...) or an another way (MQTT, 1-Wire,..) <br>
+The language should be able to get data, via serial (RS485,RS432, P1, an arduino, ...) or an another way (MQTT, 1-Wire, Z-Wave, KNX..) <br>
 You can use PHP, python, C or whatever you prefer and you are more at ease.<br>
 Pyserial (http://pyserial.sourceforge.net/) is a good help for serial communication ports .
 
